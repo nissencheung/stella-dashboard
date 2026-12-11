@@ -1,0 +1,40 @@
+# 密钥 / 凭据（绝不提交）
+.password
+.domain
+.env
+.env.*
+.report_api.json
+*.pem
+*.key
+
+# 业务数据
+*.xlsx
+*.xls
+*.csv
+api/
+dash_*.json
+data.json
+data_recent.json
+afs_rows.json
+store.json
+store_day.json
+fx_sgd_usd.json
+last_*.txt
+*.log
+.sync.lock
+
+# 备份 / 原始导出 / 截图
+*.bak*
+backups/
+raw/
+*.png
+!dashboard/favicon-32.png
+!dashboard/apple-touch-icon.png
+shot*.png
+
+# Python
+__pycache__/
+*.pyc
+
+# 系统文件
+.DS_Store
